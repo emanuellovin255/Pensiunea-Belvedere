@@ -40,9 +40,9 @@ Include: Inclus în pachet:
          August: 1.800 lei
          Septembrie: 1.800 lei
          Ziua 1:
-         De la ora 14:00: platou pescăresc
-         De la ora 19:30: friptură de pește (crap), salată de varză și desert
-         Ziua 2:
+         Peânz de la ora 14:00: platou pescăresc
+         De la ora 19:30 cină: friptură de pește (crap), salată de varză și desert
+         Ziua 2: ora 8.00 mic dejun
          Excursie de 8 ore în Deltă: la alegere Sulina, Mila 23, Pădurea Letea sau Sfântu Gheorghe
          Seara: saramură de crap cu mămăliguță și desert
          Ziua 3:
