@@ -32,7 +32,7 @@ Badge: 1.500 – 1.800 lei / persoană
 Valabil: mai – septembrie
 Include: Inclus în pachet:
          Cazare 3 nopți, cu mic dejun în fiecare dimineață
-         Acces gratuit la piscina cu apă încălzită, complex de joacă, terenul de fotbal și pontonul de pescuit
+         Acces gratuit la piscină cu apă încălzită, complex de joacă, terenul de fotbal și pontonul de pescuit
          Preț de persoană:
          Mai: 1.500 lei
          Iunie: 1.600 lei
