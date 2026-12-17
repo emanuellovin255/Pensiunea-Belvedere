@@ -50,8 +50,7 @@ Include: Inclus în pachet:
          Ziua 4: ora 8.00 mic dejun
          Check-out: până la ora 12:00
          Reduceri pentru copii:
-         2–4 ani: 75%
-         4–8 ani: 50%
+         2–4 ani: 75%    4–8 ani: 50%
          Bine de știut:
          Băuturile, masa din timpul excursiilor și safari-ul nu sunt incluse în preț
          Prânzul din excursia de o zi este opțional și se plătește separat, la punctul gastronomic
