@@ -49,21 +49,36 @@ Prânzul și safari-ul sunt opționale și nu sunt incluse în preț.
 ## Pachet Paște 2026
 
 Poza: restaurant-sala.webp
-Badge: 10–13 aprilie 2026
-Valabil: 10–13 aprilie 2026, 4 zile / 3 nopți
-Include:
-Cazare 3 nopți, mic dejun în fiecare dimineață, plus mic dejun pascal în ziua a treia
-Ziua 1 — check-in de la ora 12.00; prânz cu platou pescăresc; cina, friptură de pește la cuptor cu cartofi și salată de varză, desert plăcintă dobrogeană
-Ziua 2 — opțional, excursie cu barca; prânz cu storceag din somn și pește prăjit cu mămăliguță; cina, saramură de crap și papanași cu dulceață
-Ziua 3 — mic dejun pascal cu ouă vopsite și preparate tradiționale; prânz cu ciorbă și friptură de miel, salată de gogoșari și castraveți murați; cina, chifteluțe din pește cu piure și sos, salată de ardei copți, prăjituri de casă
-Ziua 4 — mic dejun și check-out până la ora 12.00
-Acces gratuit la piscina cu apă încălzită și la zonele de agrement
-Reducere pentru copii — 2–4 ani 75%, 4–8 ani 50%, 8–12 ani 25%
+Badge: 30.04-03.05.2027
+Valabil: 17.12.2026-29.04.2027
+Include: Ziua 1 : Check-in începând cu ora 12.00.
+         Prânz : ora 13:00-15:00
+         se va servi -  platou pescăresc ( scrumbie afumatã  /marinată , batog de somn / crap , hamsie marinată , salată de icre , pateu din peşte  , chifteluțe din pește , lacherdă , roșii , castraveți , măsline , ceapă verde ) .
+         Cina :19:00-20:00
+         friptură de pește ( crap la cuptor cu cartofi și salată de varză ) +  desert - plăcintă dobrogeană .
+         Ziua 2 :
+         Ora 8.00 - mic dejun;
+         Ora 10:00 Opțional o excursie cu barca
+         Ora 13:00-15.00 prânz : storceag din somn / felul 2 pește prăjit cu mămăliguță și mujdei ;
+         Cina 19:00-20:00   Saramură de crap cu mămăliguță  + desert - papanași cu dulceață !
+         Ziua 3 :
+         Ora 08:00 mic dejun Pascal (ouă vopsite,drop+ alte preparate tradiționale)
+         Ora 10:00 Opțional Excursie cu barca
+         Ora 13:00-14:00   Prânz :ciorbă de miel + friptură de miel asezonată cu salată de gogoşari și castraveți murați    (cei ce nu consumă miel, la cerere prealabilă putem face preparate din carne de porc/pui) .
+         Cina între orele 19:00-20:00 Chifteluțe din pește cu piure și sos +salată de ardei copți + desert: prăjituri de casă .
+         Ziua 4 :
+         Ora 08:00 mic dejun
+         Check-out  până în ora 12:00
+         Reduceri pentru Copii cu vârsta de 2-4 ani -  75%;
+         4-8ani  - 50%
+Preț: 1400
+Unitate: 1400 lei
 
-Pachetul e 1.400 lei de persoană. Oaspeții pot lua parte la slujba de Înviere la biserica din
-localitate. Băuturile nu sunt incluse. Pentru cine nu consumă miel, se poate înlocui cu porc sau
-pui, la cerere prealabilă. Pachetul nu se aplică pentru cazare în regim single. Plata se poate
-face și cu voucher de vacanță.
+Oaspeții pot lua parte la slujba de Înviere la biserica din localitate. Băuturile nu sunt
+incluse. Pentru cine nu consumă miel, se poate înlocui cu porc sau pui, la cerere prealabilă.
+Pachetul nu se aplică pentru cazare în regim single. Plata se poate face și cu voucher de
+vacanță. Acces gratuit la zona de piscină cu apă încalzită , complex de joacă pentru copii 150mp
+, teren de fotbal , ponton de pescuit în fața pensiunii , bărcuțe de agrement.
 
 <!--
   Pe /pagina-5 titlul scrie „PACHET PAŞTE 2026", iar intervalul „10.04-13.04.2025". Anul din
