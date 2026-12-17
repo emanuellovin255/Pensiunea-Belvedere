@@ -145,6 +145,8 @@ export interface Offer {
   text: string
   /** Rândurile din „Include:", pentru pagina ofertei. Lipsește la proză. */
   lines?: string[]
+  /** Textul liber de sub „Include:", când există amândouă. */
+  details?: string
   image: string
   /** Formatted, because offers are quoted per package not per night. */
   price?: string

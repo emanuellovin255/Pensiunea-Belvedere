@@ -2,7 +2,9 @@ import Image from 'next/image'
 import Link from 'next/link'
 
 import { AntetSectiune } from './AntetSectiune'
+import { ListaPuncte } from './ListaPuncte'
 import { Icon } from '@/components/Icon'
+import { grupeaza } from '@/lib/continut/program'
 import type { Offer, SiteData } from '@/content/types'
 
 /**
@@ -48,6 +50,8 @@ function CardOferta({
   labels: SiteData['booking']['labels']
 }) {
   const url = oferta.href ?? `/oferte/${oferta.slug}`
+  // Cardul arată doar prima grupă; programul întreg e pe pagina ofertei.
+  const inceput = grupeaza(oferta.lines ?? []).find((g) => g.puncte.length)
   return (
     <article className="card oferta">
       {oferta.image && (
@@ -67,7 +71,14 @@ function CardOferta({
         <h3>
           <Link href={url}>{oferta.title}</Link>
         </h3>
-        {oferta.text && <p className="lede">{oferta.text}</p>}
+        {inceput ? (
+          <div className="card-puncte">
+            {inceput.titlu && <p>{inceput.titlu}</p>}
+            <ListaPuncte puncte={inceput.puncte.slice(0, 4)} className="puncte-card" />
+          </div>
+        ) : (
+          oferta.text && <p className="lede">{oferta.text}</p>
+        )}
         <div className="card-foot">
           <div className="price">
             {oferta.price ? (

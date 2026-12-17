@@ -162,5 +162,8 @@ Verificat după redenumire: `npx tsc --noEmit` curat și `npm run verifica` cu 0
   continuarea lui, chiar dacă arată a „Cheie: valoare". Înainte, un program cu
   „Prânz : ora 13:00" se tăia la acel rând. `lib/admin/patch.ts` folosește aceeași funcție.
 - `content/types.ts` + `lib/continut/index.ts`: `Offer.lines`, rândurile din „Include:".
-- `components/sectiuni/PaginaOferta.tsx`: afișează `lines` ca listă, rând cu rând.
-- Probele sunt în `scripts/proba-patch.ts`, secțiunea 5b.
+- `lib/continut/program.ts` + `components/sectiuni/ListaPuncte.tsx`: un rând terminat cu `:`
+  (sau care începe cu „Ziua N") devine titlu, rândurile de sub el devin puncte.
+- `PaginaOferta.tsx` arată toate grupele, `Oferte.tsx` doar prima. Textul liber de sub câmpuri
+  (`Offer.details`) apare acum și când „Include:" e completat.
+- Probele sunt în `scripts/proba-patch.ts`, secțiunile 5b și 5c.

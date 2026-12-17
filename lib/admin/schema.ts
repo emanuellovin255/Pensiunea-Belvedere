@@ -430,7 +430,7 @@ export const FISIERE_PANOU: Fisier[] = [
           cheieScrisa: 'Include',
           eticheta: 'Ce include',
           tip: 'lista',
-          ajutor: 'Câte un rând pentru fiecare lucru inclus. Pot conține virgule.',
+          ajutor: 'Câte un rând pentru fiecare lucru. Un rând care se termină cu două puncte („Ziua 1:") devine titlu, iar rândurile de sub el devin puncte.',
         },
         {
           cheie: 'valabil',

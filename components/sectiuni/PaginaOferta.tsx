@@ -1,6 +1,8 @@
 import Image from 'next/image'
 
 import { BtnRezervare } from './BtnRezervare'
+import { ListaPuncte } from './ListaPuncte'
+import { grupeaza } from '@/lib/continut/program'
 import type { Offer, SiteData } from '@/content/types'
 
 /**
@@ -19,6 +21,7 @@ import type { Offer, SiteData } from '@/content/types'
  * deci nu se „verifică disponibilitatea" pentru el.
  */
 export function PaginaOferta({ oferta, date }: { oferta: Offer; date: SiteData }) {
+  const grupuri = grupeaza(oferta.lines ?? [])
 
   return (
     <main id="continut">
@@ -42,21 +45,27 @@ export function PaginaOferta({ oferta, date }: { oferta: Offer; date: SiteData }
           </div>
         )}
 
-        {oferta.lines?.length ? (
-          <ul
-            className="lede"
-            style={{ marginTop: 'var(--sp-8)', padding: 0, listStyle: 'none', display: 'grid', gap: 'var(--sp-3)' }}
-          >
-            {oferta.lines.map((rand, i) => (
-              <li key={i}>{rand}</li>
+        {grupuri.length ? (
+          <div className={grupuri.length > 1 ? 'program program-grila' : 'program'}>
+            {grupuri.map((g, i) => (
+              <section key={i}>
+                {g.titlu && <h2>{g.titlu}</h2>}
+                {g.puncte.length > 0 && <ListaPuncte puncte={g.puncte} />}
+              </section>
             ))}
-          </ul>
+          </div>
         ) : (
           oferta.text && (
             <p className="lede" style={{ marginTop: 'var(--sp-8)' }}>
               {oferta.text}
             </p>
           )
+        )}
+
+        {oferta.details && (
+          <p className="lede" style={{ marginTop: 'var(--sp-8)' }}>
+            {oferta.details}
+          </p>
         )}
 
         <div

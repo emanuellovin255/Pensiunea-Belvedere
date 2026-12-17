@@ -41,6 +41,7 @@ import {
   ordoneazaCampuri,
   stergeCamp,
 } from '../lib/admin/patch'
+import { grupeaza } from '../lib/continut/program'
 import { FISIERE_PANOU, campuriDin, type Camp } from '../lib/admin/schema'
 
 import { fileURLToPath } from 'node:url'
@@ -195,6 +196,16 @@ console.log('\n=== 5b. Program cu „Prânz : …" pe rânduri: rămâne o singu
 
   const doi = setCamp(unu, sel, 'include', 'Ziua 1 : altceva\nCina : 19:00')
   ok('o salvare nouă înlocuiește, nu adună', citit(doi) === 'Ziua 1 : altceva\nCina : 19:00' && !doi.includes('Ora 10:00 excursie'), JSON.stringify(citit(doi)))
+}
+
+console.log('\n=== 5c. Rândurile devin titluri și puncte ===')
+{
+  const g = grupeaza(['Ziua 1:', 'Prânz, 13:00–15:00: platou', 'Ziua 2 : mic dejun', 'Bine de știut:', 'Fără băuturi', 'Ora 10:00 excursie'])
+  ok('titlurile', g.map((x) => x.titlu).join('|') === 'Ziua 1|Ziua 2|Bine de știut', JSON.stringify(g))
+  ok('ora nu se taie la două puncte', g[0].puncte[0].eticheta === 'Prânz, 13:00–15:00', JSON.stringify(g[0]))
+  ok('textul de după „Ziua 2 :" e punct', g[1].puncte[0].text === 'mic dejun')
+  ok('rând fără etichetă rămâne întreg', g[2].puncte[1].eticheta === undefined && g[2].puncte[1].text === 'Ora 10:00 excursie')
+  ok('rânduri fără titlu = un singur grup', grupeaza(['a', 'b']).length === 1)
 }
 
 console.log('\n=== 6. Câmp inexistent: se adaugă după ultimul câmp, nu în descriere ===')

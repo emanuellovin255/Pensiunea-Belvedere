@@ -28,50 +28,75 @@ Text introductiv: Două pachete cu masă și program zi cu zi, plus șase trasee
 ## Pachet promoțional, 3 nopți și 4 zile
 
 Poza: exterior-pensiune-piscina.webp
-Badge: MAI - 1500 lei pers  IUNIE - 1600 lei pers  IULIE 1700lei pers AUGUST 1800 lei pers SEPTEMBRIE 1800 lei pers
+Badge: 1.500 – 1.800 lei / persoană
 Valabil: mai – septembrie
-Include:
-Cazare 3 nopți, mic dejun în fiecare dimineață
-Ziua 1 — de la ora 16.00 platou pescăresc, iar de la 19.30 friptură de pește (crap), salată de varză și desert
-Ziua 2 — excursie de 8 h în Deltă, la alegere Sulina, Mila 23, Pădurea Letea sau Sfântu Gheorghe; seara, saramură de crap cu mămăliguță și desert
-Ziua 3 — excursie de 2,5 h pe șapte lacuri; prânz cu storceag; seara, chifteluțe din pește cu piure, salată și desert
-Ziua 4 — check-out până la ora 12.00
-Acces gratuit la piscina cu apă încălzită, locul de joacă, terenul de fotbal și pontonul de pescuit
-Reducere pentru copii — 2–4 ani 75%, 4–8 ani 50%, 8–12 ani 25%
-Masa din timpul excursiilor și safari-ul nu sunt incluse în preț — sunt opționale
-
-Prețul e pe persoană și diferă de la lună la lună: mai 1.500 lei, iunie 1.600 lei, iulie 1.700
-lei, august 1.800 lei, septembrie 1.800 lei. Băuturile nu sunt incluse. Prânzul din excursia de
-o zi se plătește separat, la punctul gastronomic. Pachetul nu se aplică pentru cazare în regim
-single. Pentru cine nu mănâncă pește, preparatele se înlocuiesc cu carne, la cerere prealabilă.
-Prânzul și safari-ul sunt opționale și nu sunt incluse în preț.
+Include: Inclus în pachet:
+         Cazare 3 nopți, cu mic dejun în fiecare dimineață
+         Acces gratuit la piscina cu apă încălzită, locul de joacă, terenul de fotbal și pontonul de pescuit
+         Preț de persoană:
+         Mai: 1.500 lei
+         Iunie: 1.600 lei
+         Iulie: 1.700 lei
+         August: 1.800 lei
+         Septembrie: 1.800 lei
+         Ziua 1:
+         De la ora 16:00: platou pescăresc
+         De la ora 19:30: friptură de pește (crap), salată de varză și desert
+         Ziua 2:
+         Excursie de 8 ore în Deltă: la alegere Sulina, Mila 23, Pădurea Letea sau Sfântu Gheorghe
+         Seara: saramură de crap cu mămăliguță și desert
+         Ziua 3:
+         Excursie de 2,5 ore: pe șapte lacuri
+         Prânz: storceag
+         Seara: chifteluțe din pește cu piure, salată și desert
+         Ziua 4:
+         Check-out: până la ora 12:00
+         Reduceri pentru copii:
+         2–4 ani: 75%
+         4–8 ani: 50%
+         8–12 ani: 25%
+         Bine de știut:
+         Băuturile, masa din timpul excursiilor și safari-ul nu sunt incluse în preț
+         Prânzul din excursia de o zi este opțional și se plătește separat, la punctul gastronomic
+         Pentru cine nu mănâncă pește, preparatele se înlocuiesc cu carne, la cerere prealabilă
+         Pachetul nu se aplică pentru cazare în regim single
 
 ## Pachet Paște 2027
 
 Poza: 02af3ade-10e1-4728-a1f1-738313dd524b.webp
 Badge: 30.04-03.05.2027
 Valabil: 17.12.2026-29.04.2027
-Include: Ziua 1: check-in începând cu ora 12:00
-         Prânz, ora 13:00–15:00: platou pescăresc (scrumbie afumată/marinată, batog de somn/crap, hamsie marinată, salată de icre, pateu din pește, chifteluțe din pește, lacherdă, roșii, castraveți, măsline, ceapă verde)
-         Cină, ora 19:00–20:00: friptură de pește (crap la cuptor cu cartofi și salată de varză) + desert: plăcintă dobrogeană
-         Ziua 2: ora 08:00 mic dejun
-         Ora 10:00: opțional, o excursie cu barca
-         Prânz, ora 13:00–15:00: storceag din somn; felul 2, pește prăjit cu mămăliguță și mujdei
-         Cină, ora 19:00–20:00: saramură de crap cu mămăliguță + desert: papanași cu dulceață
-         Ziua 3: ora 08:00 mic dejun pascal (ouă vopsite, drob + alte preparate tradiționale)
-         Ora 10:00: opțional, excursie cu barca
-         Prânz, ora 13:00–14:00: ciorbă de miel + friptură de miel asezonată cu salată de gogoșari și castraveți murați (pentru cei ce nu consumă miel, la cerere prealabilă, putem face preparate din carne de porc/pui)
-         Cină, ora 19:00–20:00: chifteluțe din pește cu piure și sos + salată de ardei copți + desert: prăjituri de casă
-         Ziua 4: ora 08:00 mic dejun
-         Check-out până la ora 12:00
+Include: Ziua 1:
+         Check-in: începând cu ora 12:00
+         Prânz, 13:00–15:00: platou pescăresc (scrumbie afumată/marinată, batog de somn/crap, hamsie marinată, salată de icre, pateu din pește, chifteluțe din pește, lacherdă, roșii, castraveți, măsline, ceapă verde)
+         Cină, 19:00–20:00: friptură de pește (crap la cuptor cu cartofi și salată de varză); desert: plăcintă dobrogeană
+         Ziua 2:
+         Mic dejun, 08:00
+         Opțional, 10:00: excursie cu barca
+         Prânz, 13:00–15:00: storceag din somn; felul 2: pește prăjit cu mămăliguță și mujdei
+         Cină, 19:00–20:00: saramură de crap cu mămăliguță; desert: papanași cu dulceață
+         Ziua 3:
+         Mic dejun pascal, 08:00: ouă vopsite, drob și alte preparate tradiționale
+         Opțional, 10:00: excursie cu barca
+         Prânz, 13:00–14:00: ciorbă de miel; friptură de miel asezonată cu salată de gogoșari și castraveți murați
+         Cină, 19:00–20:00: chifteluțe din pește cu piure și sos, salată de ardei copți; desert: prăjituri de casă
+         Ziua 4:
+         Mic dejun, 08:00
+         Check-out: până la ora 12:00
+         Acces gratuit:
+         Zona de piscină cu apă încălzită
+         Complex de joacă pentru copii, 150 mp
+         Teren de fotbal
+         Ponton de pescuit în fața pensiunii
+         Bărcuțe de agrement
+         Bine de știut:
+         Oaspeții pot lua parte la slujba de Înviere la biserica din localitate
+         Băuturile nu sunt incluse
+         Pentru cine nu consumă miel, pregătim preparate din porc sau pui, la cerere prealabilă
+         Pachetul nu se aplică pentru cazare în regim single
+         Plata se poate face și cu voucher de vacanță
 Preț: 1400
 Unitate: lei
-
-Oaspeții pot lua parte la slujba de Înviere la biserica din localitate. Băuturile nu sunt
-incluse. Pentru cine nu consumă miel, se poate înlocui cu porc sau pui, la cerere prealabilă.
-Pachetul nu se aplică pentru cazare în regim single. Plata se poate face și cu voucher de
-vacanță. Acces gratuit la zona de piscină cu apă încalzită , complex de joacă pentru copii 150mp
-, teren de fotbal , ponton de pescuit în fața pensiunii , bărcuțe de agrement.
 
 <!--
   Pe /pagina-5 titlul scrie „PACHET PAŞTE 2026", iar intervalul „10.04-13.04.2025". Anul din
@@ -89,53 +114,58 @@ vacanță. Acces gratuit la zona de piscină cu apă încalzită , complex de jo
 
 Poza: excursie-plaja-sulina.webp
 Valabil: aproximativ 2,5 ore
-
-Se pleacă din portul Murighiol pe brațul Sfântu Gheorghe — Dunărea Veche — Satul Uzlina — Canalul
-Uzlina — Lacul Uzlina, unde se văd nuferii, păsările și fauna Deltei — Lacul Durnuleapca — Lacul
-Isăcel — Lacul Isac — Canalul Isac — Canalul Litcov — Canalul Lung, de unde se iese în brațul
-Sulina — Satul Crișan — Dunăre — Plaja Sulina, destinația finală.
+Include: Durată: aproximativ 2,5 ore
+         Plecare: portul Murighiol
+         Destinație: Plaja Sulina
+         De văzut: nuferii, păsările și fauna Deltei, pe Lacul Uzlina
+         Traseu: brațul Sfântu Gheorghe – Dunărea Veche – Satul Uzlina – Canalul Uzlina – Lacul Uzlina – Lacul Durnuleapca – Lacul Isăcel – Lacul Isac – Canalul Isac – Canalul Litcov – Canalul Lung – brațul Sulina – Satul Crișan – Dunăre – Plaja Sulina
 
 ## Excursie: Plaja Sfântu Gheorghe
 
 Poza: excursie-plaja-sf-gheorghe.webp
 Valabil: aproximativ 2,5 ore
-
-Se pleacă din portul Murighiol pe brațul Sfântu Gheorghe — Dunărea Veche — Satul Uzlina — Canalul
-Uzlina — Lacul Uzlina, cu nuferii și păsările Deltei — Lacul Durnuleapca — Lacul Isăcel — Lacul
-Isac — Canalul Isac — Canalul Litcov — Canalul Caraorman-Crișan — Canalul Caraorman — Lacul Puiu —
-Canalul Mocansca — Lacul Erenciuc, de unde se iese pe Dunăre, direcția Sfântu Gheorghe.
+Include: Durată: aproximativ 2,5 ore
+         Plecare: portul Murighiol
+         Destinație: Sfântu Gheorghe
+         De văzut: nuferii și păsările Deltei, pe Lacul Uzlina
+         Traseu: brațul Sfântu Gheorghe – Dunărea Veche – Satul Uzlina – Canalul Uzlina – Lacul Uzlina – Lacul Durnuleapca – Lacul Isăcel – Lacul Isac – Canalul Isac – Canalul Litcov – Canalul Caraorman-Crișan – Canalul Caraorman – Lacul Puiu – Canalul Mocansca – Lacul Erenciuc – Dunăre, direcția Sfântu Gheorghe
 
 ## Excursie: Pădurea Letea
 
 Poza: excursie-padurea-letea.webp
 Valabil: aproximativ 2,5 ore până la destinație
-
-Se pleacă din portul Murighiol spre brațul Sulina — Sat Crișan — Dunărea Veche — Canalul Magiaru
-— Canalul Letea — Sat Letea. Aici se fac safari cu căruța sau cu mașinuțe de teren pentru
-vizitarea pădurii Letea, iar apoi se poate servi masa la un localnic contra-cost (prânz
-pescăresc - felul1 + fel 2+desert + băuturi = 100 lei de pers. sau prânz de carne (fel 2 +desert
-+ băuturi= 50 lei de pers. )la un punct gastronomic. Taxă safari 35 lei de persoană, taxă
-intrate în pădure 10 lei de pers. - acestea se plătesc la Letea.
+Include: Durată: aproximativ 2,5 ore până la destinație
+         Plecare: portul Murighiol
+         Destinație: satul Letea
+         La fața locului: safari cu căruța sau cu mașinuțe de teren, pentru vizitarea Pădurii Letea
+         Traseu: brațul Sulina – Sat Crișan – Dunărea Veche – Canalul Magiaru – Canalul Letea – Sat Letea
+         Se plătesc separat, la Letea:
+         Taxă safari: 35 lei de persoană
+         Taxă intrare în pădure: 10 lei de persoană
+         Masa, opțional, contra cost, la un localnic:
+         Prânz pescăresc: felul 1, felul 2, desert și băuturi, 100 lei de persoană
+         Prânz cu carne: felul 2, desert și băuturi, 50 lei de persoană
 
 ## Excursie: Pădurea Caraorman
 
 Poza: excursie-padurea-caraorman.webp
 Valabil: aproximativ 2,5 ore
-
-Se pleacă din portul Murighiol pe brațul Sfântu Gheorghe — Dunărea Veche — Satul Uzlina — Canalul
-Uzlina — Lacul Uzlina, cu nuferii și păsările Deltei — Lacul Durnuleapca — Lacul Isăcel — Lacul
-Isac — Canalul Isac — Canalul Litcov — Canalul Caraorman-Crișan — Canalul Caraorman — Sat Caraorman.
-Aici se pot face safari pentru vizitarea pădurii cu mașinuțe speciale și se poate lua masa la un
-localnic, la un punct gastronomic.
+Include: Durată: aproximativ 2,5 ore
+         Plecare: portul Murighiol
+         Destinație: satul Caraorman
+         De văzut: nuferii și păsările Deltei, pe Lacul Uzlina
+         La fața locului: safari cu mașinuțe speciale, pentru vizitarea pădurii
+         Masa: se poate lua la un localnic, la un punct gastronomic
+         Traseu: brațul Sfântu Gheorghe – Dunărea Veche – Satul Uzlina – Canalul Uzlina – Lacul Uzlina – Lacul Durnuleapca – Lacul Isăcel – Lacul Isac – Canalul Isac – Canalul Litcov – Canalul Caraorman-Crișan – Canalul Caraorman – Sat Caraorman
 
 ## Excursie: Șapte lacuri din Deltă
 
 Poza: excursie-sase-lacuri.webp
 Valabil: 2,5 – 3 ore
-
-Tura scurtă, de admirare a faunei, a păsărilor și a florei Deltei Dunării, pe lacurile Uzlina,
-Durnuleapca, Isăcel, CabluVata, Criscioara și Hleboca. E traseul potrivit dacă ai copii mici sau
-doar o jumătate de zi liberă.
+Include: Durată: 2,5 – 3 ore
+         De văzut: fauna, păsările și flora Deltei Dunării
+         Potrivit pentru: familii cu copii mici sau cine are doar o jumătate de zi liberă
+         Traseu: lacurile Uzlina, Durnuleapca, Isăcel, CabluVata, Criscioara și Hleboca
 
 <!--
   Clientul îi spune „turul celor 7 lacuri", de asta titlul. Lista de mai sus are doar șase nume,
@@ -146,11 +176,12 @@ doar o jumătate de zi liberă.
 
 Poza: excursie-mila-23.webp
 Valabil: aproximativ 2 ore dus și 2 ore întors
-
-Se merge până în satul Mila 23, unde se vizitează Muzeul lui Ivan Patzaichin (nu se percepe taxă
-de vizitare ) . După vizită se poate servi masa, contra-cost, la un punct gastronomic cu care
-colaborăm,(prânz pescăresc - felul 1 + fel 2+desert + băuturi = 100 lei de persoana sau prânz de
-carne (fel 2 +desert + bauturi= 50 lei de pers. )
+Include: Durată: aproximativ 2 ore dus și 2 ore întors
+         Destinație: satul Mila 23
+         De vizitat: Muzeul lui Ivan Patzaichin, fără taxă de vizitare
+         Masa, contra cost, la un punct gastronomic cu care colaborăm:
+         Prânz pescăresc: felul 1, felul 2, desert și băuturi, 100 lei de persoană
+         Prânz cu carne: felul 2, desert și băuturi, 50 lei de persoană
 
 <!--
   Erau opt trasee, preluate de pe site-ul lor. Clientul a confirmat că se fac șase, așa că

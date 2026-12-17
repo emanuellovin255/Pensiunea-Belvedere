@@ -30,6 +30,7 @@ import { linkRezervare } from '@/lib/whatsapp'
 
 import { FISIERE, rezolva } from './fisiere'
 import { analizeaza, boolean, lista, numar, numarZecimal, slug, sugereaza, text, type Bloc, type Document } from './md'
+import { peUnRand } from './program'
 import { radacinaClientDir } from './radacina'
 import { Raport } from './raport'
 import { citesteSetari, type Setari } from './setari'
@@ -560,12 +561,14 @@ export function incarcaClient(nume: string, limba: Limba = 'ro'): ContinutClient
     if (!b.titlu || b === bSectiuneOferte) return []
     const ctx = { fisier: FISIERE.oferte, linie: b.linie, unde: b.titlu }
     verificaChei(b, CHEI_OFERTA, FISIERE.oferte, raport)
+    const randuri = lista(b.campuri.get('include'))
     return [
       {
         slug: slug(b.titlu),
         title: b.titlu,
-        text: camp(b, 'include') ?? b.text ?? '',
-        lines: camp(b, 'include') ? lista(b.campuri.get('include')) : undefined,
+        text: randuri.length ? peUnRand(randuri) : (b.text ?? ''),
+        lines: randuri.length ? randuri : undefined,
+        details: randuri.length ? text(b.text) : undefined,
         image: poza(camp(b, 'poza'), ctx, poze, raport) ?? '',
         price: camp(b, 'pret'),
         priceWas: camp(b, 'pret anterior'),

@@ -120,6 +120,50 @@ h3 { font-size: var(--fs-xl); }
   text-wrap: pretty;
 }
 
+/* Puncte: programul unui pachet, traseul unei excursii. */
+.puncte { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-3); }
+.puncte li { position: relative; padding-left: 1.25rem; color: var(--ink-soft); text-wrap: pretty; }
+.puncte li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.puncte strong { color: var(--ink); font-weight: var(--fw-semibold); }
+
+.card-puncte { margin-block: var(--sp-3) var(--sp-5); }
+.card-puncte > p {
+  margin-bottom: var(--sp-2);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--accent);
+}
+.puncte-card { gap: var(--sp-2); font-size: var(--fs-sm); }
+.puncte-card li {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+.program { margin-top: var(--sp-8); max-width: 68ch; }
+.program section { padding-block: 0; }
+.program h2 {
+  font-size: var(--fs-xl);
+  margin-bottom: var(--sp-4);
+  padding-bottom: var(--sp-3);
+  border-bottom: 1px solid var(--line);
+}
+.program-grila { max-width: none; display: grid; gap: var(--sp-10) var(--sp-12); }
+@media (min-width: 821px) {
+  .program-grila { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 /* Cifrele aliniate în coloană: prețuri, capacități, note. */
 .tabular { font-variant-numeric: tabular-nums; }
 
