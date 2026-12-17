@@ -97,6 +97,10 @@ Include: Ziua 1:
 Preț: 1400
 Unitate: lei
 
+Reduceri pentru Copii cu vârsta de 2-4 ani - 75%; 4-8ani - 50% Acces gratuit la zona de piscină
+cu apă încalzită , complex de joacă pentru copii 150mp , teren de fotbal , ponton de pescuit în
+fața pensiunii , bărcuțe de agrement.
+
 <!--
   Pe /pagina-5 titlul scrie „PACHET PAŞTE 2026", iar intervalul „10.04-13.04.2025". Anul din
   interval e o greșeală de tipar la ei: Paștele ortodox din 2026 cade pe 12 aprilie, deci
