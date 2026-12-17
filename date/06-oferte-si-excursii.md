@@ -56,7 +56,7 @@ Include: Inclus în pachet:
          Băuturile, masa din timpul excursiilor și safari-ul nu sunt incluse în preț
          Prânzul din excursia de o zi este opțional și se plătește separat, la punctul gastronomic
          Pentru cine nu mănâncă pește, preparatele se înlocuiesc cu carne, la cerere prealabilă
-         Pachetul nu se aplică pentru cazare în regim single
+         Pachetul nu se aplică pentru cazare în regim single.
 
 ## Pachet Paște 2027
 
