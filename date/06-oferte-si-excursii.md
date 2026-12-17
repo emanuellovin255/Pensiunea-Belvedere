@@ -44,9 +44,8 @@ Include: Inclus în pachet:
          Ziua 2: ora 8.00 mic dejun
          Excursie de 8 ore în Deltă: la alegere Sulina, Mila 23, Pădurea Letea sau Sfântu Gheorghe
          Seara: saramură de crap cu mămăliguță și desert
-         Ziua 3:  ora 8.00 mic dejun
-         Excursie de 2,5 ore: pe șapte lacuri
-         Prânz: storceag
+         Ziua 3:  ora 8.00 mic dejun ,Excursie de 2,5 ore: pe șapte lacuri
+         Prânz: storceag +pește prăjit
          Seara: chifteluțe din pește cu piure, salată și desert
          Ziua 4: ora 8.00 mic dejun
          Check-out: până la ora 12:00
