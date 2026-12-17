@@ -52,8 +52,11 @@ Poza: 02af3ade-10e1-4728-a1f1-738313dd524b.webp
 Badge: 30.04-03.05.2027
 Valabil: 17.12.2026-29.04.2027
 Include: Ziua 1 : Check-in începând cu ora 12.00.
-         Prânz se va servi -  platou pescăresc ( scrumbie afumatã  /marinată , batog de somn / crap , hamsie marinată , salată de icre , pateu din peşte  , chifteluțe din pește , lacherdă , roșii , castraveți , măsline , ceapă verde ) .Cina
-         friptură de pește ( crap la cuptor cu cartofi și salată de varză ) +  desert - plăcintă dobrogeană .
+         Prânz-Cina
+         Ziua 2 :  mic dejun; Opțional o excursie cu barcaș prânz -Cina
+         Ziua 3 : mic dejun Pascal, Opțional Excursie cu barca .  Prânz -Cina
+         Ziua 4 : mic dejun
+         Check-out  până în ora 12:00
          Ziua 2 :  mic dejun; Opțional o excursie cu barcaș prânz : storceag din somn / felul 2 pește prăjit cu mămăliguță și mujdei ;Cina -Saramură de crap cu mămăliguță  + desert - papanași cu dulceață !
          Ziua 3 : mic dejun Pascal (ouă vopsite,drop+ alte preparate tradiționale), Opțional Excursie cu barca .  Prânz :ciorbă de miel + friptură de miel asezonată cu salată de gogoşari și castraveți murați    (cei ce nu consumă miel, la cerere prealabilă putem face preparate din carne de porc/pui) .Cina -Chifteluțe din pește cu piure și sos +salată de ardei copți + desert: prăjituri de casă .
          Ziua 4 : mic dejun   Check-out  până în ora 12:00
