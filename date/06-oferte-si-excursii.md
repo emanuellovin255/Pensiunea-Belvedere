@@ -54,7 +54,6 @@ Include: Inclus în pachet:
          Reduceri pentru copii:
          2–4 ani: 75%
          4–8 ani: 50%
-         8–12 ani: 25%
          Bine de știut:
          Băuturile, masa din timpul excursiilor și safari-ul nu sunt incluse în preț
          Prânzul din excursia de o zi este opțional și se plătește separat, la punctul gastronomic
