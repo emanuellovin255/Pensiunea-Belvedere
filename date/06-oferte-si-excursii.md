@@ -222,8 +222,10 @@ doar o jumătate de zi liberă.
 Poza: excursie-mila-23.webp
 Valabil: aproximativ 2 ore dus și 2 ore întors
 
-Se merge până în satul Mila 23, unde se vizitează Muzeul lui Ivan Patzaichin. După vizită se poate
-servi masa, contra cost, la un punct gastronomic cu care colaborăm.
+Se merge până în satul Mila 23, unde se vizitează Muzeul lui Ivan Patzaichin (nu se percepe taxă
+de vizitare ) . După vizită se poate servi masa, contra-cost, la un punct gastronomic cu care
+colaborăm,(prânz pescăresc - felul 1 + fel 2+desert + băuturi = 100 lei de persoana sau prânz de
+carne (fel 2 +desert + bauturi= 50 lei de pers. )
 
 <!--
   Erau opt trasee, preluate de pe site-ul lor. Clientul a confirmat că se fac șase, așa că
