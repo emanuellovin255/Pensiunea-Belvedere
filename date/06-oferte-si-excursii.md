@@ -64,6 +64,18 @@ Include: Ziua 1 : Check-in începând cu ora 12.00.
          Cina între orele 19:00-20:00 Chifteluțe din pește cu piure și sos +salată de ardei copți + desert: prăjituri de casă .
          Ziua 4 :Ora 08:00 mic dejun
          Check-out  până în ora 12:00
+         Prânz : ora 13:00-15:00 se va servi -  platou pescăresc ( scrumbie afumatã  /marinată , batog de somn / crap , hamsie marinată , salată de icre , pateu din peşte  , chifteluțe din pește , lacherdă , roșii , castraveți , măsline , ceapă verde ) .
+         Cina :19:00-20:00 friptură de pește ( crap la cuptor cu cartofi și salată de varză ) +  desert - plăcintă dobrogeană .
+         Ziua 2 :Ora 8.00 - mic dejun;
+         Ora 10:00 Opțional o excursie cu barca
+         Ora 13:00-15.00 prânz : storceag din somn / felul 2 pește prăjit cu mămăliguță și mujdei ;
+         Cina 19:00-20:00   Saramură de crap cu mămăliguță  + desert - papanași cu dulceață !
+         Ziua 3 : Ora 08:00 mic dejun Pascal (ouă vopsite,drop+ alte preparate tradiționale)
+         Ora 10:00 Opțional Excursie cu barca
+         Ora 13:00-14:00   Prânz :ciorbă de miel + friptură de miel asezonată cu salată de gogoşari și castraveți murați    (cei ce nu consumă miel, la cerere prealabilă putem face preparate din carne de porc/pui) .
+         Cina între orele 19:00-20:00 Chifteluțe din pește cu piure și sos +salată de ardei copți + desert: prăjituri de casă .
+         Ziua 4 :Ora 08:00 mic dejun
+         Check-out  până în ora 12:00
          Prânz : ora 13:00-15:00
          se va servi -  platou pescăresc ( scrumbie afumatã  /marinată , batog de somn / crap , hamsie marinată , salată de icre , pateu din peşte  , chifteluțe din pește , lacherdă , roșii , castraveți , măsline , ceapă verde ) .
          Cina :19:00-20:00
