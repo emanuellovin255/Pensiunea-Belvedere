@@ -32,7 +32,7 @@
    fișierul altcuiva în tăcere.
    ============================================================ */
 
-import { normalizeaza } from '@/lib/continut/md'
+import { esteContinuare, normalizeaza } from '@/lib/continut/md'
 
 /* ------------------------------------------------------------------ */
 /* Scanare                                                            */
@@ -204,7 +204,8 @@ export function blocuri(text: string): PozitieBloc[] {
  * un câmp cu o singură valoare plus două rânduri de descriere.
  */
 export function campuri(text: string, de: number, pana: number): PozitieCamp[] {
-  const { linii, esteComentariu } = curata(text.split('\n'))
+  const brute = text.split('\n')
+  const { linii, esteComentariu } = curata(brute)
   const gasite: PozitieCamp[] = []
   let deschis: PozitieCamp | null = null
 
@@ -231,7 +232,9 @@ export function campuri(text: string, de: number, pana: number): PozitieCamp[] {
       continue
     }
 
-    const cheieBruta = cheieDinLinie(linie)
+    // Pe linia brută, nu pe cea albită: un comentariu la început de rând
+    // lasă spații în urmă, iar alea nu sunt indentare.
+    const cheieBruta: string | null = deschis && esteContinuare(brute[i]) ? null : cheieDinLinie(linie)
     if (cheieBruta) {
       deschis = {
         cheie: normalizeaza(cheieBruta),

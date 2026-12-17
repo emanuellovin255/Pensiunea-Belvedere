@@ -565,6 +565,7 @@ export function incarcaClient(nume: string, limba: Limba = 'ro'): ContinutClient
         slug: slug(b.titlu),
         title: b.titlu,
         text: camp(b, 'include') ?? b.text ?? '',
+        lines: camp(b, 'include') ? lista(b.campuri.get('include')) : undefined,
         image: poza(camp(b, 'poza'), ctx, poze, raport) ?? '',
         price: camp(b, 'pret'),
         priceWas: camp(b, 'pret anterior'),

@@ -141,7 +141,10 @@ export interface Feature {
 export interface Offer {
   slug: string
   title: string
+  /** Pe un singur rând: carduri, meta description, JSON-LD, llms.txt. */
   text: string
+  /** Rândurile din „Include:", pentru pagina ofertei. Lipsește la proză. */
+  lines?: string[]
   image: string
   /** Formatted, because offers are quoted per package not per night. */
   price?: string

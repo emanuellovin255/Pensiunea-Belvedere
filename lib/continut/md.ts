@@ -181,6 +181,21 @@ function esteCamp(linie: string): RegExpMatchArray | null {
   return m
 }
 
+/**
+ * Rând indentat (două spații sau un tab) = continuarea câmpului de deasupra.
+ *
+ * Fără regula asta, un program de pachet scris pe rânduri („Prânz: ora
+ * 13:00", „Ziua 2: mic dejun") se rupea la primul rând cu două puncte:
+ * restul listei devenea câmpuri necunoscute și dispărea de pe site, iar
+ * panoul lăsa rândurile vechi în fișier la fiecare salvare.
+ *
+ * Contează doar cât timp un câmp e deschis. Un fișier scris aliniat la
+ * stânga se citește exact ca înainte. `patch.ts` folosește aceeași funcție.
+ */
+export function esteContinuare(linieBruta: string): boolean {
+  return /^(\t| {2,})/.test(linieBruta)
+}
+
 /** Scoate comentariile HTML. Sunt instrucțiuni pentru om, nu conținut. */
 function faraComentarii(s: string): string {
   return s.replace(/<!--[\s\S]*?-->/g, '')
@@ -260,7 +275,9 @@ export function analizeaza(brut: string): Document {
       continue
     }
 
-    const m = esteCamp(linie)
+    // Un rând indentat sub un câmp deschis e continuarea lui, chiar dacă
+    // arată a câmp — vezi `esteContinuare`.
+    const m = campDeschis && esteContinuare(brut1) ? null : esteCamp(linie)
     if (m) {
       const tinta = subbloc ?? bloc ?? doc
       const cheie = normalizeaza(m[1])

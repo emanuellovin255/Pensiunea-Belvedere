@@ -179,6 +179,24 @@ console.log('\n=== 5. Listă pe mai multe rânduri: scrisă aliniat, citită în
   ok('comentariile intacte', JSON.stringify(comentarii(text)) === JSON.stringify(comentarii(nou)))
 }
 
+console.log('\n=== 5b. Program cu „Prânz : …" pe rânduri: rămâne o singură listă ===')
+{
+  // Rânduri care arată a câmp („Cheie: valoare"), cum le scrie gazda.
+  const text = readFileSync(path.join(DATE, '06-oferte-si-excursii.md'), 'utf8')
+  const sel = { titlu: 'Pachet promoțional, 3 nopți și 4 zile' }
+  const program = ['Ziua 1 : Check-in începând cu ora 12.00.', 'Prânz : ora 13:00-15:00', 'Ziua 2 :', 'Ora 10:00 excursie']
+  const chei = (t: string) => [...analizeaza(t).blocuri.find((x) => x.titlu === sel.titlu)!.campuri.keys()].join()
+  const citit = (t: string) => analizeaza(t).blocuri.find((x) => x.titlu === sel.titlu)!.campuri.get('include')
+
+  const unu = setCamp(text, sel, 'include', program.join('\n'))
+  ok('site-ul citește tot programul', citit(unu) === program.join('\n'), JSON.stringify(citit(unu)))
+  ok('niciun câmp inventat din rândurile programului', chei(unu) === chei(text), chei(unu))
+  ok('a doua salvare identică nu atinge fișierul', setCamp(unu, sel, 'include', program.join('\n')) === unu)
+
+  const doi = setCamp(unu, sel, 'include', 'Ziua 1 : altceva\nCina : 19:00')
+  ok('o salvare nouă înlocuiește, nu adună', citit(doi) === 'Ziua 1 : altceva\nCina : 19:00' && !doi.includes('Ora 10:00 excursie'), JSON.stringify(citit(doi)))
+}
+
 console.log('\n=== 6. Câmp inexistent: se adaugă după ultimul câmp, nu în descriere ===')
 {
   const text = readFileSync(path.join(DATE, '04-camere.md'), 'utf8')

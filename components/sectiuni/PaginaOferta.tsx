@@ -42,10 +42,21 @@ export function PaginaOferta({ oferta, date }: { oferta: Offer; date: SiteData }
           </div>
         )}
 
-        {oferta.text && (
-          <p className="lede" style={{ marginTop: 'var(--sp-8)', whiteSpace: 'pre-line' }}>
-            {oferta.text}
-          </p>
+        {oferta.lines?.length ? (
+          <ul
+            className="lede"
+            style={{ marginTop: 'var(--sp-8)', padding: 0, listStyle: 'none', display: 'grid', gap: 'var(--sp-3)' }}
+          >
+            {oferta.lines.map((rand, i) => (
+              <li key={i}>{rand}</li>
+            ))}
+          </ul>
+        ) : (
+          oferta.text && (
+            <p className="lede" style={{ marginTop: 'var(--sp-8)' }}>
+              {oferta.text}
+            </p>
+          )
         )}
 
         <div

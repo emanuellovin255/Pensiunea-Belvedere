@@ -153,3 +153,14 @@ de contact — aceea își ia textele din `02-…`.
 
 Verificat după redenumire: `npx tsc --noEmit` curat și `npm run verifica` cu 0 erori și
 0 avertismente.
+
+---
+
+## 6. Liste cu două puncte în ele (`md.ts`, `patch.ts`, pagina ofertei)
+
+- `lib/continut/md.ts`: `esteContinuare()`. Un rând indentat sub un câmp deschis e
+  continuarea lui, chiar dacă arată a „Cheie: valoare". Înainte, un program cu
+  „Prânz : ora 13:00" se tăia la acel rând. `lib/admin/patch.ts` folosește aceeași funcție.
+- `content/types.ts` + `lib/continut/index.ts`: `Offer.lines`, rândurile din „Include:".
+- `components/sectiuni/PaginaOferta.tsx`: afișează `lines` ca listă, rând cu rând.
+- Probele sunt în `scripts/proba-patch.ts`, secțiunea 5b.
