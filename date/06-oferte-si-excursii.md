@@ -52,7 +52,11 @@ Poza: 02af3ade-10e1-4728-a1f1-738313dd524b.webp
 Badge: 30.04-03.05.2027
 Valabil: 17.12.2026-29.04.2027
 Include: Ziua 1 : Check-in începând cu ora 12.00.
-         Prânz-Cina
+         Prânz-Cină
+         Ziua 2 :  mic dejun; Opțional o excursie cu barca,  prânz -Cina
+         Ziua 3 : mic dejun Pascal, Opțional Excursie cu barca .  Prânz -Cina
+         Ziua 4 : mic dejun
+         Check-out  până în ora 12:00
          Ziua 2 :  mic dejun; Opțional o excursie cu barcaș prânz -Cina
          Ziua 3 : mic dejun Pascal, Opțional Excursie cu barca .  Prânz -Cina
          Ziua 4 : mic dejun
