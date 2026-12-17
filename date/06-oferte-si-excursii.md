@@ -185,9 +185,12 @@ Canalul Mocansca — Lacul Erenciuc, de unde se iese pe Dunăre, direcția Sfân
 Poza: excursie-padurea-letea.webp
 Valabil: aproximativ 2,5 ore până la destinație
 
-Se pleacă din portul Murighiol spre brațul Sulina — Sat Crișan — Dunărea Veche — Canalul Magiaru —
-Canalul Letea — Sat Letea. Aici se fac safari cu căruța sau cu mașinuțe de teren pentru vizitarea
-pădurii Letea, iar apoi se poate servi masa la un localnic, la un punct gastronomic.
+Se pleacă din portul Murighiol spre brațul Sulina — Sat Crișan — Dunărea Veche — Canalul Magiaru
+— Canalul Letea — Sat Letea. Aici se fac safari cu căruța sau cu mașinuțe de teren pentru
+vizitarea pădurii Letea, iar apoi se poate servi masa la un localnic contra-cost (prânz
+pescăresc - felul1 + fel 2+desrt + bauturi = 100 lei de persoana sau prânz de carne (fel 2
++desert + bauturi= 50 lei de pers. )la un punct gastronomic. Taxă safari 35 lei de persoană,
+taxă intrate in pădure 10 lei de pers. - acestea se plătesc la Letea.
 
 ## Excursie: Pădurea Caraorman
 
