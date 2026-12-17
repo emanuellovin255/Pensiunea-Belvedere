@@ -113,7 +113,7 @@ panou, de la **Setări**.
 | **Camere** | `/camere` | `04-camere.md` |
 | **O cameră anume** (×6) | `/camere/camera-dubla-cu-balcon` | `04-camere.md`, blocul camerei |
 | **Oferte** | `/oferte` | `06-oferte-si-excursii.md` |
-| **O ofertă sau o excursie** (×8) | `/oferte/pachet-paste-2026` | `06-oferte-si-excursii.md`, blocul ei |
+| **O ofertă sau o excursie** (×8) | `/oferte/pachet-paste-2027` | `06-oferte-si-excursii.md`, blocul ei |
 | **Meniu** | `/meniu` | `07-meniu-restaurant.md` |
 | **Contact** | `/contact` | `02-telefon-email-si-adresa.md` |
 | **Mulțumim** (după trimiterea formularului) | `/multumim` | text al site-ului, nu se editează din `date/` |

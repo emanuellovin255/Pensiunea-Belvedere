@@ -2,6 +2,13 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/oferte/pachet-paste-2026",
+      "destination": "/oferte/pachet-paste-2027",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

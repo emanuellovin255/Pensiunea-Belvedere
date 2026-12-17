@@ -171,8 +171,8 @@ console.log('\n=== 5. Listă pe mai multe rânduri: scrisă aliniat, citită în
 {
   const text = readFileSync(path.join(DATE, '06-oferte-si-excursii.md'), 'utf8')
   const bucati = ['Cazare 3 nopți, cu mic dejun', 'Acces la piscină, gratuit', 'O excursie cu barca']
-  const nou = setCamp(text, { titlu: 'Pachet Paște 2026' }, 'include', bucati.join('\n'))
-  const b = analizeaza(nou).blocuri.find((x) => x.titlu === 'Pachet Paște 2026')!
+  const nou = setCamp(text, { titlu: 'Pachet Paște' }, 'include', bucati.join('\n'))
+  const b = analizeaza(nou).blocuri.find((x) => x.titlu.startsWith('Pachet Paște'))!
   const citit = b.campuri.get('include')!.split('\n')
   ok('trei elemente, cu virgulele lor', citit.length === 3, JSON.stringify(citit))
   ok('virgula din primul element a rămas', citit[0] === 'Cazare 3 nopți, cu mic dejun', citit[0])

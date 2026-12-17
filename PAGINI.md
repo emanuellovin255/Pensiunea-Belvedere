@@ -79,7 +79,7 @@ rezervare. Toate vin din blocul `##` al camerei din `04-camere.md`.
 | Adresa în română | Adresa în engleză |
 |---|---|
 | `/oferte/pachet-promotional-3-nopti-si-4-zile` | `/en/offers/promotional-package-3-nights-and-4-days` |
-| `/oferte/pachet-paste-2026` | `/en/offers/easter-package-2026` |
+| `/oferte/pachet-paste-2027` | `/en/offers/easter-package-2026` |
 | `/oferte/excursie-plaja-sulina` | `/en/offers/boat-trip-sulina-beach` |
 | `/oferte/excursie-plaja-sfantu-gheorghe` | `/en/offers/boat-trip-sfantu-gheorghe-beach` |
 | `/oferte/excursie-padurea-letea` | `/en/offers/boat-trip-the-letea-forest` |

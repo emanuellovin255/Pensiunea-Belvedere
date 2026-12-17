@@ -46,7 +46,7 @@ o zi se plătește separat, la punctul gastronomic. Pachetul nu se aplică pentr
 single. Pentru cine nu mănâncă pește, preparatele se înlocuiesc cu carne, la cerere prealabilă.
 Prânzul și safari-ul sunt opționale și nu sunt incluse în preț.
 
-## Pachet Paște 2026
+## Pachet Paște 2027
 
 Poza: 02af3ade-10e1-4728-a1f1-738313dd524b.webp
 Badge: 30.04-03.05.2027
@@ -65,7 +65,7 @@ Include: Ziua 1: check-in începând cu ora 12:00
          Ziua 4: ora 08:00 mic dejun
          Check-out până la ora 12:00
 Preț: 1400
-Unitate: 1400 lei
+Unitate: lei
 
 Oaspeții pot lua parte la slujba de Înviere la biserica din localitate. Băuturile nu sunt
 incluse. Pentru cine nu consumă miel, se poate înlocui cu porc sau pui, la cerere prealabilă.
